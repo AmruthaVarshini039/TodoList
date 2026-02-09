@@ -1,0 +1,135 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #f06, #4a90e2);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    color: #fff;
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.input-box {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 0.8rem;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+button {
+    padding: 0.8rem 1rem;
+    border-radius: 8px;
+    border: none;
+    background: #ff6b6b;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff4757;
+}
+
+.todo {
+    background: rgba(255,255,255,0.2);
+    margin-top: 1rem;
+    padding: 0.8rem;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    animation: slideFadeIn 0.4s ease;
+    transition: transform 0.2s;
+}
+
+.todo:hover {
+    transform: translateY(-3px);
+}
+
+.task {
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.task.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.date {
+    font-size: 0.75rem;
+    opacity: 0.8;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.edit, .delete {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.edit:hover { color: #1e90ff; }
+.delete:hover { color: #ff4757; }
+
+.clear {
+    width: 100%;
+    margin-top: 1.5rem;
+    background: #1e90ff;
+}
+
+.clear:hover {
+    background: #187bcd;
+}
+
+/* Animations */
+@keyframes slideFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-out {
+    animation: fadeOut 0.3s ease forwards;
+}
+
+@keyframes fadeOut {
+    to {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+}
